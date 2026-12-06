@@ -5,12 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta
     name="description"
-    content="SYZ WORK — Interior design by Salah Younis. Bespoke residential kitchens, parametric structures, and architectural detailing."
+    content="SYZ WORK — Interior design by salahyunes. Bespoke residential kitchens, parametric structures, and architectural detailing."
   />
   <meta name="theme-color" content="#0A0A0A" />
-  <title>SYZ WORK — Salah Younis, Interior Designer</title>
+  <title>SYZ WORK — salahyunes, Interior Designer</title>
 
-  <!-- Clean geometric typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -127,7 +126,6 @@
       font-size: 0.85rem;
     }
 
-    /* Navigation */
     .site-header {
       position: absolute;
       z-index: 20;
@@ -202,7 +200,6 @@
       height: 1.1rem;
     }
 
-    /* Hero */
     .hero {
       position: relative;
       display: flex;
@@ -333,7 +330,6 @@
       background: #555;
     }
 
-    /* Expertise */
     .expertise-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -375,7 +371,6 @@
       line-height: 1.8;
     }
 
-    /* Projects */
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -395,6 +390,17 @@
       border: 1px solid #222;
       background-color: #111;
       isolation: isolate;
+    }
+
+    .project-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+
+    .project-card:hover .project-image img {
+      transform: scale(1.04);
     }
 
     .project-image::before,
@@ -426,42 +432,10 @@
         linear-gradient(135deg, #101010, #242424 50%, #111 84%);
     }
 
-    .image-kitchen::before {
-      inset: 18% 18% 22% 19%;
-      border: 1px solid #444;
-      background:
-        linear-gradient(0deg, #151515 0 12%, #393939 12% 13%, #1d1d1d 13% 100%),
-        #242424;
-      box-shadow: 2rem 1rem 5rem #080808;
-    }
-
-    .image-kitchen::after {
-      top: 18%;
-      right: 18%;
-      width: 22%;
-      height: 42%;
-      border: 1px solid #383838;
-      background: linear-gradient(135deg, #323232, #171717);
-    }
-
     .image-pavilion {
       background:
         radial-gradient(ellipse at 50% 70%, #242424 0, #151515 35%, transparent 68%),
         #101010;
-    }
-
-    .image-pavilion::before {
-      inset: 17% 15% 13%;
-      background: repeating-linear-gradient(90deg, #282828 0 2px, transparent 2px 12px);
-      clip-path: polygon(0 20%, 50% 0, 100% 20%, 100% 100%, 0 100%);
-      opacity: 0.9;
-    }
-
-    .image-pavilion::after {
-      inset: 25% 28% 0;
-      border: 1px solid #484848;
-      border-bottom: 0;
-      transform: perspective(350px) rotateX(5deg);
     }
 
     .image-villa {
@@ -471,48 +445,11 @@
         linear-gradient(145deg, #202020, #111 70%);
     }
 
-    .image-villa::before {
-      inset: 13% 13% 0;
-      background:
-        linear-gradient(90deg, transparent 0 18%, #111 18% 19%, transparent 19% 73%, #151515 73% 74%, transparent 74%),
-        linear-gradient(0deg, #191919 0 3%, transparent 3%),
-        linear-gradient(135deg, #393939, #181818);
-      clip-path: polygon(0 15%, 50% 0, 100% 15%, 100% 100%, 0 100%);
-      box-shadow: 0 1rem 3rem #000;
-    }
-
-    .image-villa::after {
-      top: 43%;
-      right: 26%;
-      width: 25%;
-      height: 42%;
-      border: 1px solid #4a4a4a;
-      background: linear-gradient(135deg, #222, #111);
-    }
-
     .image-retail {
       background:
         linear-gradient(0deg, #171717 0 24%, transparent 24%),
         linear-gradient(90deg, transparent 49.7%, #333 50%, transparent 50.3%),
         #111;
-    }
-
-    .image-retail::before {
-      inset: 18% 15% 20%;
-      border: 1px solid #444;
-      background:
-        linear-gradient(90deg, transparent 0 31%, #0c0c0c 31% 33%, transparent 33% 66%, #0c0c0c 66% 68%, transparent 68%),
-        linear-gradient(0deg, #161616 0 5%, #353535 5% 6%, #202020 6% 100%);
-      box-shadow: 0 2rem 5rem #080808;
-    }
-
-    .image-retail::after {
-      top: 28%;
-      left: 22%;
-      width: 56%;
-      height: 1px;
-      background: #626262;
-      box-shadow: 0 2rem #4c4c4c, 0 4rem #4c4c4c;
     }
 
     .project-meta {
@@ -550,7 +487,6 @@
       white-space: nowrap;
     }
 
-    /* About */
     .about-layout {
       display: grid;
       grid-template-columns: 0.85fr 1.15fr;
@@ -606,7 +542,6 @@
       text-transform: uppercase;
     }
 
-    /* Contact and footer */
     .contact-section {
       padding-bottom: 2rem;
     }
@@ -678,7 +613,6 @@
       letter-spacing: 0.06em;
     }
 
-    /* Scroll reveal */
     .reveal {
       opacity: 0;
       transform: translateY(18px);
@@ -956,8 +890,8 @@
 
         <div class="projects-grid">
           <article class="project-card reveal">
-            <div class="project-image image-kitchen" role="img" aria-label="Monochrome abstract placeholder for a minimalist marble kitchen render">
-              <span class="placeholder-label">Replace with project render</span>
+            <div class="project-image image-kitchen" role="img" aria-label="Minimalist Marble Kitchen">
+              <span class="placeholder-label">Project 01</span>
             </div>
             <div class="project-meta">
               <div>
@@ -969,8 +903,8 @@
           </article>
 
           <article class="project-card reveal">
-            <div class="project-image image-pavilion" role="img" aria-label="Monochrome abstract placeholder for a parametric timber pavilion render">
-              <span class="placeholder-label">Replace with project render</span>
+            <div class="project-image image-pavilion" role="img" aria-label="Parametric Timber Pavilion">
+              <span class="placeholder-label">Project 02</span>
             </div>
             <div class="project-meta">
               <div>
@@ -982,8 +916,8 @@
           </article>
 
           <article class="project-card reveal">
-            <div class="project-image image-villa" role="img" aria-label="Monochrome abstract placeholder for a modern villa interior render">
-              <span class="placeholder-label">Replace with project render</span>
+            <div class="project-image image-villa" role="img" aria-label="Modern Villa Interior">
+              <span class="placeholder-label">Project 03</span>
             </div>
             <div class="project-meta">
               <div>
@@ -995,8 +929,8 @@
           </article>
 
           <article class="project-card reveal">
-            <div class="project-image image-retail" role="img" aria-label="Monochrome abstract placeholder for a bespoke retail display render">
-              <span class="placeholder-label">Replace with project render</span>
+            <div class="project-image image-retail" role="img" aria-label="Bespoke Retail Display">
+              <span class="placeholder-label">Project 04</span>
             </div>
             <div class="project-meta">
               <div>
@@ -1056,22 +990,14 @@
           <div class="contact-links" aria-label="Contact and social links">
             <a
               class="contact-link"
-              href="https://www.instagram.com/zebarisalah026/"
+              href="https://linktr.ee/Salahyunes"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <span>Instagram · @zebarisalah026</span><span aria-hidden="true">↗</span>
+              <span>Linktree · All Links &amp; Socials</span><span aria-hidden="true">↗</span>
             </a>
-            <a
-              class="contact-link"
-              href="https://www.behance.net/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>Behance · Portfolio</span><span aria-hidden="true">↗</span>
-            </a>
-            <a class="contact-link" href="mailto:hello@syzwork.com">
-              <span>Project inquiries · Email</span><span aria-hidden="true">↗</span>
+            <a class="contact-link" href="mailto:syzwrrk@gmail.com">
+              <span>Email · syzwrrk@gmail.com</span><span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>
